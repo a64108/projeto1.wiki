@@ -69,7 +69,7 @@ if __name__ == '__main__':
 
 * [UAlg](https://ualg.pt)
 * [Github] (https://github.com)
-* Um link para o ficheiro [README](../blob/wiki/README.md) no mesmo repositório.
+* Um link para o ficheiro [README](../blob/main/README.md) no mesmo repositório.
 
 ## Imagens
 
