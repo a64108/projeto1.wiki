@@ -70,6 +70,15 @@ if __name__ == '__main__':
 * [UAlg](https://ualg.pt)
 * [Github] (https://github.com)
 * Um link para o ficheiro [README](../blob/main/README.md) no mesmo repositório.
+* Link para outra página do mesmo wiki: **TODO**
+
+#### Links de referencia
+
+O link para a [Universidade do algarve][ualg], ou para o [Github][1], ou para [google]
+
+[ualg]: https://www.ualg.pt
+[google]: https://google.com
+[1]: https://github.com
 
 ## Imagens
 
