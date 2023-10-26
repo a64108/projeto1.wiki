@@ -34,3 +34,42 @@ Pode-se misturar símbolos diferentes na mesma lista, mas o mais comum é usar s
 3. Ovos
    1. Cozidos
    2. Crus
+
+## Formatação
+
+* _itálico_, escrevendo o texto entre dois _.
+* **negrito**, utilizando dois ** no inicio e dois ** no fim.
+* ~~rasurado~~, é obtido com dois ~~ no inicio e dois ~~ no fim.
+* ´´fonte monoespaçada´´, é obtido com dois ´´ no incio e dois ´´ no fim.
+
+## Fonte Monoespaçada
+
+> To be or not to be
+>
+> --William Shakespear
+
+Referenciar algo é feito usando > ao inicio da linha.
+
+## Codigo
+
+Caso queiram escrever uma secção de código na mesma linha `print ("Hello World!")`
+
+Se for necessário uma listagem de código, deve-se usar 3 ´.
+
+
+```python
+if __name__ == '__main__':
+    print("Hello World!")
+```
+
+    a=0
+    x = 0
+
+## Links
+
+* [UAlg](https://ualg.pt)
+* [Github] (https://github.com)
+* Um link para o ficheiro [README](../blob/main/README.md) no mesmo repositório.
+
+## Imagens
+
